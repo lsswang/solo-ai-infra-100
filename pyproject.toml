@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synth-receipt"
+version = "1.0.0"
+description = "Streaming multi-fragment tool-receipt engine and synthesis-batch release console"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+packages = ["synth"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
